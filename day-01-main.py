@@ -4,7 +4,7 @@ from itertools import islice
 def topThree(reverse=True):
     ids = {}
 
-    for id in fileinput.input(files='input.txt'):
+    for id in fileinput.input(files='day-01-input.txt'):
         norm_id = int(id)
         ids[norm_id] = ids[norm_id]+1 if bool(norm_id in ids) else 0 
 
